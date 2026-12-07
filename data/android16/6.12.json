@@ -2,7 +2,7 @@
   "android_version": "android16",
   "kernel_version": "6.12",
   "deprecated_cutoff": "",
-  "lts": "6.12.120",
+  "lts": "6.12.121",
   "entries": [
     {
       "date": "2025-06",
@@ -46,7 +46,8 @@
     },
     {
       "date": "2026-12",
-      "kernel": "6.12.97"
+      "kernel": "6.12.97",
+      "ref": "refs/heads/android16-6.12-2026-12"
     }
   ]
 }
